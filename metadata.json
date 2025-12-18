@@ -1,0 +1,5 @@
+{
+  "name": "ResumeCraft",
+  "description": "An intelligent, AI-powered resume generator that creates ATS-friendly resumes, provides smart content suggestions, and analyzes job description compatibility using Google Gemini.",
+  "requestFramePermissions": []
+}
